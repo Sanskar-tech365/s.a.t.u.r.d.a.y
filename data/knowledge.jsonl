@@ -1960,3 +1960,8 @@
 {"event": "voice_response", "data": "Warning: system resources high. CPU 100 percent, memory 87 percent."}
 {"event": "voice_response", "data": "Siren detected. Do you want traffic updates or to call emergency contacts?"}
 {"event": "voice_response", "data": "Siren detected. Do you want traffic updates or to call emergency contacts?"}
+{"event": "voice_response", "data": "How’s your day going? Anything you want me to handle?"}
+{"event": "voice_response", "data": "How’s your day going? Anything you want me to handle?"}
+{"event": "voice_response", "data": "SATURDAY: EDITH, give me a quick security readout."}
+{"event": "voice_response", "data": "EDITH: Perimeter nominal. Want me to watch for anomalies?"}
+{"event": "voice_response", "data": "SATURDAY: Great. I can cue some focus music if you like."}
